@@ -60,7 +60,7 @@ Start the V5 brain terminal by opening a new terminal and running `cargo v5 term
 
 ## Step through each address
 
-Hold <kbd>Ctrl</kbd> (Windows, Linux) or <kbd>Command</kbd> while clicking on each address to jump to reveal what code was running during the crash. More recent function calls will appear at the top of the stack trace.
+Hold <kbd>Ctrl</kbd> (Windows, Linux) or <kbd>Command</kbd> (macOS) while clicking on each address to jump to reveal what code was running during the crash. More recent function calls will appear at the top of the stack trace.
 
 ![Clicking through each address in a PROS project's stack trace](https://github.com/vexide/symbolizer-for-vex-v5/raw/main/images/stack-trace.gif)
 
