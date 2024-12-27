@@ -1,4 +1,4 @@
-VEX V5 frameworks such as PROS, VEXCode, and vexide don't give specific line numbers or file names after a crash; instead, they provide a hexadecimal address number describing the buggy code's location in the robot's memory. You can then use Symbolizer for VEX V5 to turn this number into something more useful for humans and jump to the exact line where your code crashed.
+VEX V5 frameworks such as PROS, VEXcode, and vexide don't give specific line numbers or file names after a crash; instead, they provide a hexadecimal address number describing the buggy code's location in the robot's memory. You can then use Symbolizer for VEX V5 to turn this number into something more useful for humans and jump to the exact line where your code crashed.
 
 ## Install the Visual Studio Code extension
 
@@ -12,7 +12,7 @@ The address marks exactly where your code crashed and can be easily identified a
 
 | VEXcode and vexide | PROS |
 |---------|------|
-| ![A VEXCode program displaying a memory permission error](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true) | ![A PROS program displaying a data abort exception](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0) |
+| ![A VEXcode program displaying a memory permission error](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true) | ![A PROS program displaying a data abort exception](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0) |
 | <p align="center">The address is <samp>03800128</samp>.</p> | <p align="center">The address is <samp>3801bd4</samp>.</p> |
 
 ## Find the buggy code
