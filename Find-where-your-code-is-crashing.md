@@ -6,7 +6,7 @@ Symbolizer for VEX V5 is available in the VS Code extension marketplace and can 
 
 <https://marketplace.visualstudio.com/items?itemName=vexide.symbolizer-for-vex-v5>
 
-## Find the address
+## Identify the address
 
 The address marks exactly where your code crashed and can be easily identified as the string of letters and numbers on the second line of the V5 brain's display during a crash. It usually begins with <samp>38</samp> or <samp>78</samp>.
 
