@@ -1,4 +1,4 @@
-VEX V5 frameworks such as PROS, VEXcode, and vexide don't give specific line numbers or file names after a crash; instead, they provide a hexadecimal address number describing the buggy code's location in the robot's memory. You can use the Visual Studio Code extension Symbolizer for VEX V5 to turn this number into something more useful for humans and jump to the exact line where your code crashed.
+VEX V5 frameworks such as PROS, VEXcode, and vexide don't give specific line numbers or file names after a crash; instead, they provide a hexadecimal address number describing the buggy code's location in the robot's memory. You can use the Visual Studio Code extension Symbolizer for VEX V5 to turn this number into something more useful for humans, revealing the exact line where your code crashed.
 
 ## Install the Visual Studio Code extension
 
@@ -10,7 +10,7 @@ Installing this extension will allow you to find the location where your code cr
 
 ## Identify the address
 
-The address marks exactly where your code crashed and can be easily identified as the string of letters and numbers on the second line of the V5 brain's display during a crash. It usually begins with <samp>38</samp> or <samp>78</samp>.
+The address numerically encodes where your code crashed and can be easily identified as the string of letters and numbers on the second line of the V5 brain's display during a crash. It usually begins with <samp>38</samp> or <samp>78</samp>.
 
 | VEXcode and vexide | PROS |
 |---------|------|
