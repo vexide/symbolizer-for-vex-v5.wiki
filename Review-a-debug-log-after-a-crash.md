@@ -68,7 +68,7 @@ Start the V5 brain terminal by selecting <kbd>PROS icon \> V5 Brain \> Brain Ter
 
 ### Option 2: View logs using vexide
 
-Install vexide by following the instructions on this page:
+Install the vexide tooling by following the instructions on this page:
 
 https://vexide.dev/docs/prerequisites/
 
