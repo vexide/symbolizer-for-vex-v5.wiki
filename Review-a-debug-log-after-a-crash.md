@@ -6,7 +6,7 @@ This feature is not included in VEXcode, so this guide won't work if you're usin
 ## Background information
 
 <details>
-<summary>What are stack traces?</summary>
+<summary>What are stack traces? (Click to expand)</summary>
 
 The VEX V5 frameworks PROS and vexide provide users with "stack traces" to aid in debugging during a crash. These help the savvy developer figure out exactly what caused a crash. For example, in the following Rust program, the program will crash because the function `foo` is given a number bigger than 5:
 
