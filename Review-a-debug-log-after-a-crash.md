@@ -71,6 +71,8 @@ Start the V5 brain terminal by selecting <kbd>PROS icon \> V5 Brain \> Brain Ter
 
 ### Option 2: View logs using vexide
 
+This option is only recommended for people who are already using vexide to develop their robot. If you are using PROS, do not use this method.
+
 Install the vexide tooling by following the instructions on this page:
 
 https://vexide.dev/docs/prerequisites/
