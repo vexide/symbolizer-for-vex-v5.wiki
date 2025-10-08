@@ -8,35 +8,38 @@ This feature is not included in VEXcode, so this guide won't work if you're usin
 <details>
 <summary>What are stack traces? (Click to expand)</summary>
 
-The VEX V5 frameworks PROS and vexide provide users with "stack traces" to aid in debugging during a crash. These help the savvy developer figure out exactly what caused a crash. For example, in the following Rust program, the program will crash because the function `foo` is given a number bigger than 5:
+A Stack Trace is a list of every function that was running during a crash. For example, if a function named `main` ran a different function named `move_to_point` (which then crashed), the stack trace would list both of those functions in order of how recently they were called. 
 
-```rs
-fn foo(num: i32) {
-    if num > 5 {
-        panic!("num was bigger than 5");
+Stack traces are useful for determining a larger reason for a crash. If a function only crashes sometimes (maybe `move_to_point` works for some points but not others), then you can use the trace to determine specifically which points are problematic.
+
+For example, the following program will crash because the function `move_to_point` is given a number bigger than 5:
+
+```c
+void move_to_point(int x, int y) {
+    if (x > 5) {
+        abort(); // (line 3)
     }
 }
 
-fn main() {
-    foo(10);
+int main() {
+    move_to_point(3, 5); // (line 8)
+
+    move_to_point(10, 15); // (line 10)
 }
 ```
 
-If this code ran in a desktop environment, the crash message would include the following stack trace, which contains information about where the code crashed:
+The stack trace for this crash would show not only that the crash happened in `move_to_point`, but that it was indirectly caused by line 10 in `main`.
 
 ```
-thread 'main' panicked at src/main.rs:3:9:
-num was bigger than 5
+Abort occurred!
 stack backtrace:
-   0: rust_begin_unwind
-   1: core::panicking::panic_fmt
-   2: playground::foo
-             at ./src/main.rs:3:9
-   3: playground::main
-             at ./src/main.rs:8:5
+   1: move_to_point()
+             at main.c:3
+   2: playground::main
+             at main.c:10
 ```
 
-Code running on a VEX V5 robot doesn't give specific line numbers or file names in stack traces, instead logging machine-readable address codes. Read on to learn how to use these to solve robot code crashes.
+Unfortunately, programs running on a VEX V5 robot don't give specific line numbers or file names in stack traces, instead logging machine-readable address codes. You can use Symbolizer for VEX V5 to turn address codes into something more useful, like the stack trace above. Read on to learn how!
 </details>
 
 ## Install the Visual Studio Code extension
