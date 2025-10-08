@@ -35,7 +35,7 @@ Abort occurred!
 stack backtrace:
    1: move_to_point()
              at main.c:3
-   2: playground::main
+   2: main()
              at main.c:10
 ```
 
