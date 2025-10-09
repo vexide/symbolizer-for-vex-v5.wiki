@@ -1,7 +1,5 @@
 VEX V5 frameworks such as PROS, VEXcode, and vexide don't give specific line numbers or file names after a crash; instead, they provide a hexadecimal address number describing the buggy code's location in the robot's memory. You can use the Visual Studio Code extension Symbolizer for VEX V5 to turn this number into something more useful for humans, revealing the exact line where your code crashed.
 
-(If you're using PROS, you can also check out [these instructions](https://github.com/vexide/symbolizer-for-vex-v5/wiki/Review-a-debug-log-after-a-crash) which describe how to use its Debug Log feature to get more info about the crash!) 
-
 ## Install the Visual Studio Code extension
 
 Symbolizer for VEX V5 is available in the VS Code extension marketplace and can be installed alongside the PROS or VEX Robotics (VEXCode) extensions:
@@ -24,3 +22,5 @@ The address numerically encodes where your code crashed and can be easily identi
 In Visual Studio Code, press <kbd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></kbd> (Windows, Linux) or <kbd><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></kbd> (macOS) to open the command selector. Then, select "Jump to Address" and enter the address displayed on the brain's screen. The editor will then move the cursor to the crash's location.
 
 ![The "Jump to Address" command, which reveals the crash location in the editor](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/jump-to-address.gif?raw=true)
+
+If you're using PROS or vexide and are still stumped after following this guide, make sure to also check out [these instructions](https://github.com/vexide/symbolizer-for-vex-v5/wiki/Review-a-debug-log-after-a-crash) which describe how to obtain and use a debug log to find the indirect causes of a crash.
