@@ -1,3 +1,5 @@
+This tutorial will help you find where and why your VEX V5 robot code crashed using only the on-screen error message.
+
 VEX V5 frameworks such as PROS, VEXcode, and vexide don't give specific line numbers or file names after a crash; instead, they provide a hexadecimal address number describing the buggy code's location in the robot's memory. You can use the Visual Studio Code extension Symbolizer for VEX V5 to turn this number into something more useful for humans, revealing the exact line where your code crashed.
 
 ## Install the Visual Studio Code extension
