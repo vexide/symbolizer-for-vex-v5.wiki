@@ -14,6 +14,8 @@ Installing this extension will allow you to find the location where your code cr
 
 The address numerically encodes where your code crashed and can be easily identified as the string of letters and numbers on the second line of the V5 brain's display during a crash. It usually begins with <samp>38</samp> or <samp>78</samp>.
 
+Here are some example error screens and their corresponding addresses:
+
 | VEXcode and vexide | PROS |
 |---------|------|
 | ![A VEXcode program displaying a memory permission error](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true) | ![A PROS program displaying a data abort exception](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0) |
