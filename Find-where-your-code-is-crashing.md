@@ -16,10 +16,10 @@ The address numerically encodes where your code crashed and can be easily identi
 
 Here are some example error screens and their corresponding addresses:
 
-| VEXcode and vexide | PROS |
-|---------|------|
-| ![A VEXcode program displaying a memory permission error](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true) | ![A PROS program displaying a data abort exception](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0) |
-| <p align="center">The address is <samp>03800128</samp>.</p> | <p align="center">The address is <samp>3801bd4</samp>.</p> |
+| VEXcode | PROS | vexide |
+|---------|------|--------|
+| ![A VEXcode program displaying a memory permission error](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true) | ![A PROS program displaying a data abort exception](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0) | ![A vexide program displaying a data abort exception](https://github.com/user-attachments/assets/0eef9c1e-6d1e-454b-b6f6-893261427aeb) |
+| <p align="center">The address is <samp>03800128</samp>.</p> | <p align="center">The address is <samp>3801bd4</samp>.</p> | <p align="center">The address is <samp>0x3800ed0</samp>, on the first line.</p> |
 
 ## Find the buggy code
 
