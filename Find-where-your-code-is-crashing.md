@@ -21,6 +21,8 @@ Here are some example error screens and their corresponding addresses. Click on 
 | [![A VEXcode program displaying a memory permission error](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true)](https://github.com/vexide/symbolizer-for-vex-v5/blob/main/images/crash.png?raw=true) | [![A PROS program displaying a data abort exception](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0)](https://github.com/user-attachments/assets/0ba5c57b-16f7-4165-97ab-0d3e2d8a33a0) | [![A vexide program displaying a data abort exception](https://github.com/user-attachments/assets/0eef9c1e-6d1e-454b-b6f6-893261427aeb)](https://github.com/user-attachments/assets/0eef9c1e-6d1e-454b-b6f6-893261427aeb) |
 | <p align="center">The address is <samp>03800128</samp>.</p> | <p align="center">The address is <samp>3801bd4</samp>.</p> | <p align="center">The address is <samp>0x3800ed0</samp>, on the first line.</p> |
 
+Sometimes there might be multiple numbers that look like addresses on an error screen, but there's no harm in trying more than one if you're not sure which to use.
+
 ## Find the buggy code
 
 In Visual Studio Code, press <kbd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></kbd> (Windows, Linux) or <kbd><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></kbd> (macOS) to open the command selector. Then, select "Jump to Address" and enter the address displayed on the brain's screen. The editor will then move the cursor to the crash's location.
